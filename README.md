@@ -61,7 +61,8 @@ sudo nano /var/www/mutillidae/config.inc
 Type msfadmin when prompted for the root password. 
 Once nano opens config.inc file, look for the line $dbname = ‘metasploit’ as shown in Figure  below:
 ##  OUTPUT
-<img width="959" height="832" alt="image" src="https://github.com/user-attachments/assets/9b837513-2e20-4fdf-b4a5-3116ed4740cf" />
+<img width="960" height="843" alt="Register" src="https://github.com/user-attachments/assets/2f2cb698-9b11-474f-b15f-1d56a1890962" />
+
 
 
 Replace ‘metasploit’ with ‘owasp10’ and make sure the lines end with semicolon ; as shown in Figure
